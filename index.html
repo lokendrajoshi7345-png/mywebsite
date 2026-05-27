@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday ❤️</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h2>🎉 Surprise 🎉</h2>
+      <p>Happy Birthday My Special Person ❤️</p>
+      <button onclick="closePopup()">Open Website</button>
+    </div>
+  </div>
+
+  <!-- Floating Balloons -->
+  <div class="balloons">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Music -->
+  <audio id="birthdayMusic" loop>
+    <!-- Replace with your music -->
+    <source src="nastelbom-happy-birthday-495860.mp3" type="audio/mp3">
+  </audio>
+
+  <button class="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+  <!-- Hero Section -->
+  <!-- Coke Animation Section -->
+  <section class="coke-section">
+    <h2>Click the Coke! 🥤</h2>
+    <div class="coke-bottle" id="cokeBottle">
+      <div class="coke-top"></div>
+      <div class="coke-label"></div>
+      <div class="coke-bottom"></div>
+      <div class="coke-cut" id="cokeCut"></div>
+    </div>
+    <p id="cokeMsg" style="display:none;margin-top:10px;">Coke is cut! 🎉</p>
+  </section>
+  <section class="hero">
+    <h1>Happy Birthday ❤️</h1>
+    <p>Wishing you endless happiness, love, and beautiful memories.</p>
+
+    <div class="countdown">
+      <h2>Special Day Counter</h2>
+      <!-- <div id="timer">00 Days 00 Hours 00 Minutes 00 Seconds</div> -->
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery-section">
+    <h2>Beautiful Memories 📸</h2>
+
+    <div class="gallery">
+      <!-- Replace photos here -->
+      <img src="photo5.jpeg" alt="photo1">
+      <img src="phota2.jpeg" alt="photo2">
+      <img src="photo3.jpeg" alt="photo3">
+      <img src="photo4.jpeg" alt="photo4">
+    </div>
+  </section>
+
+  <!-- Message Card -->
+  <section class="message-section">
+    <div class="message-card">
+      <h2>Special Message 💌</h2>
+
+      <!-- Change Message Here -->
+      <p>
+        You are the most beautiful part of my life.
+        Thank you for bringing happiness, love,
+        and smiles every day.
+        May your birthday be as amazing as you are ❤️
+      </p>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="timeline-section">
+    <h2>Our Journey ✨</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>First Meeting</h3>
+        <p>The day everything started ❤️</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Best Memory</h3>
+        <p>Our unforgettable moments together 💕</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Today</h3>
+        <p>Celebrating your special day 🎂</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cake -->
+  <section class="cake-section">
+    <h2>Birthday Cake 🎂</h2>
+
+    <div class="cake">
+      <div class="candle"></div>
+      <div class="top"></div>
+      <div class="middle"></div>
+      <div class="bottom"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Made with Love ❤️</p>
+  </footer>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti"></canvas>
+
+  <script src="script.js"></script>
+  <script>
+    // Coke Animation
+    const cokeBottle = document.getElementById('cokeBottle');
+    const cokeCut = document.getElementById('cokeCut');
+    const cokeMsg = document.getElementById('cokeMsg');
+    if(cokeBottle) {
+      cokeBottle.addEventListener('click', function() {
+        cokeBottle.classList.add('cut');
+        cokeCut.style.display = 'block';
+        cokeMsg.style.display = 'block';
+      });
+    }
+  </script>
+</body>
+</html>
